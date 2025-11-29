@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+color: white;
+
+    padding-top: 10px;
+
+
+}
+nav img{
+    width: 90px;
+    border-radius: 30px;
+}
+section h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+}
+section{
+    background-image: url("2acd1425057b1a445fa5f044248785b3.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+.contanier{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  width: fit-content;
+  text-align: center;
+
+  border-radius: 30px;
+  padding: 40px;
+  transition: 0.5s;
+}
+.card img{
+    width: 250px;
+    border-radius: 20px;
+}
+.card button{
+    background-color: rgb(0, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
+   color: rgb(0, 0, 0);
+    border-radius: 30px;
+    transition: 0.5s;
+}
+.card:hover{
+    cursor: pointer;
+    transform: scale(1.01);
+    filter: drop-shadow(0 0 20px rgb(0, 0, 0));
+}
+button:hover{
+      cursor: pointer;
+    transform: scale(1.01);
+    filter: drop-shadow(0 0 20px rgb(178, 104, 104));
+    color: black;
+    background-color: rgb(255, 255, 255);
+}
+.media{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+color: black;
+text-align: center;
+    border-radius: 30px;
+    border: 2px solid snow;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    transition: 0.5s;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.media img{
+    width: 70px;
+     border-radius: 20px;
+     transition: 0.5s;
+}
+.media img:hover{
+    cursor: pointer;
+    transform: scale(1.01);
+    filter: drop-shadow(0 0 30px rgb(255, 51, 0));
+    background-color: rgb(255, 51, 0);
+    border-radius: 20px;
+}
+.media:hover{
+    cursor: pointer;
+    transform: scale(1.01);
+    filter: drop-shadow(0 0 30px rgb(233, 233, 224));
+}
